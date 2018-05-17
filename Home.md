@@ -1,4 +1,4 @@
-Height9_Width11_Tumbler_Iterations5000
+com.epam.Height9_Width11_Tumbler_Iterations5000
 
 |     Team    | Mode | Count | Score | Error | Units |
 |:-----------:|:----:|:-----:|:-----:|:-----:|:-----:|
