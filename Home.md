@@ -24,7 +24,7 @@ com.epam.benchmarks.Height100_Width100_Alive5000_Iterations5000
 
 |     Team    | Mode | Count | Score | Error | Units |
 |-------------|:----:|:-----:|:-----:|:-----:|:-----:|
+| Sweet_life  | avgt |   30  | 0.421 | 0.009 |  s/op | <- Unstable
 | Hello World | avgt |   30  | 1.052 | 0.115 |  s/op |
 | Survivors   | avgt |   30  | 2.223 | 0.123 |  s/op |
 | Java++      | avgt |   30  | 2.514 | 0.021 |  s/op |
-| Sweet_life  | avgt |   30  |   SO  |   SO  |  s/op |
