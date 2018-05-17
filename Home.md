@@ -9,6 +9,17 @@ com.epam.benchmarks.Height100_Width10000_Alive500000_Iterations250
 
 ----
 
+com.epam.benchmarks.Height1000_Width1000_Glider_Iterations1000
+
+|     Team    | Mode | Count | Score | Error | Units |
+|-------------|:----:|:-----:|:-----:|:-----:|:-----:|
+| Hello World | avgt |   30  | 0.008 | 0.001 |  s/op |
+| Java++      | avgt |   30  | 0.167 | 0.002 |  s/op |
+| Survivors   | avgt |   30  | 2.887 | 0.020 |  s/op |
+| Sweet_life  | avgt |   30  | 5.244 | 0.177 |  s/op |
+
+----
+
 com.epam.benchmarks.Height9_Width11_Tumbler_Iterations5000
 
 |     Team    | Mode | Count | Score | Error | Units |
