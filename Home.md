@@ -7,6 +7,8 @@ com.epam.benchmarks.Height9_Width11_Tumbler_Iterations5000
 | Java++      | avgt |   30  | 2.581 | 0.017 |  s/op |
 | Sweet_life  | avgt |   30  |   SO  |   SO  |  s/op |
 
+----
+
 com.epam.benchmarks.Height11_Width18_Line_Iterations5000
 
 |     Team    | Mode | Count | Score | Error | Units |
